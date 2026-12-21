@@ -5,4 +5,4 @@
             ??? example "Possible values"
                 --8<-- "includes/enum/personType.en.md"
 
-        - **`Age`**: (`int`) `Optional`. Person age. Required only if the person is a child or a baby (types `1` and `2`).
+        - **`Age`**: (`int`) `Optional`. Person age. Required only if the person is a child or a baby (types `0` and `1`).

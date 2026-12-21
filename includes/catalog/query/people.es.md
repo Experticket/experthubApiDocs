@@ -5,4 +5,4 @@
             ??? example "Posibles valores"
                 --8<-- "includes/enum/personType.md"
 
-        - **``Age``**: (``int``) ``Opcional``. Edad de la persona. Obligatorio, únicamente, si se trata de un niño o bebé (tipo ``1`` y ``2``).
+        - **``Age``**: (``int``) ``Opcional``. Edad de la persona. Obligatorio, únicamente, si se trata de un niño o bebé (tipos ``0`` y ``1``).
